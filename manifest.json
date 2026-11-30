@@ -404,6 +404,15 @@
         "Linux 디버깅 AI 분석의뢰용 복사 및 UI 개선"
       ],
       "source_sha": "c0ce2ae87945f505dc9558baf674d9f3ed1888a0"
+    },
+    {
+      "version": "261130.07v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.07v/VWT-Setup-261130.07v-win-x64.exe",
+      "sha256": "680a4a97388c4660929e8bd73938c982f71288c9fb37a0c67c5eebb46333c731",
+      "commits": [
+        "서버트리 우클릭 원격접속 및 Ping 단일 대상 처리"
+      ],
+      "source_sha": "c52a15df59eabe635fd6f8a007a2b078a59acfcb"
     }
   ]
 }
