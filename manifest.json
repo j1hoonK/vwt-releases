@@ -348,6 +348,15 @@
         "원격접속 분할보기 빈 영역 자동 확장"
       ],
       "source_sha": "2078e3e6f8f8fe5e26bfc074d62f44397c7017fe"
+    },
+    {
+      "version": "261130.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.01v/VWT-Setup-261130.01v-win-x64.exe",
+      "sha256": "a23973fdcef52aeffe029c7382fd84a88af04eea13403e8f5c32613b4a789e99",
+      "commits": [
+        "서버트리 Windows·Linux 구분 아이콘 추가"
+      ],
+      "source_sha": "f8eeee12cc901b10a12f961a9f9918327b8bfb34"
     }
   ]
 }
