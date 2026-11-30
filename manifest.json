@@ -357,6 +357,15 @@
         "서버트리 Windows·Linux 구분 아이콘 추가"
       ],
       "source_sha": "f8eeee12cc901b10a12f961a9f9918327b8bfb34"
+    },
+    {
+      "version": "261130.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.02v/VWT-Setup-261130.02v-win-x64.exe",
+      "sha256": "88afd69c001e555e1839cb2cdf40d4586df10864ee310b7653b1f2eca8d854c3",
+      "commits": [
+        "Linux 디버깅 장애 판별 및 핵심 이상 징후 분석 개선"
+      ],
+      "source_sha": "6a8fd9e6e0238d64afc5347b3daf69846d7aacc4"
     }
   ]
 }
