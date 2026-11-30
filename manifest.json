@@ -413,6 +413,15 @@
         "서버트리 우클릭 원격접속 및 Ping 단일 대상 처리"
       ],
       "source_sha": "c52a15df59eabe635fd6f8a007a2b078a59acfcb"
+    },
+    {
+      "version": "261130.08v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.08v/VWT-Setup-261130.08v-win-x64.exe",
+      "sha256": "65de7a3641e6e832466ab38da7958e956378b3210bbed94f32af609452e5f4ef",
+      "commits": [
+        "Linux 디버깅 로그 원문 보존 및 장애 우선순위 개선"
+      ],
+      "source_sha": "2ba685ed23d6d5e17f8cea0beed90ed2ae9b01c3"
     }
   ]
 }
