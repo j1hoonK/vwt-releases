@@ -375,6 +375,17 @@
         "Linux 디버깅 자체 로그 오탐 제거 및 장애 요약 개선"
       ],
       "source_sha": "d11f0fdc8e0a26a885bb6e31d1ded59fec2de583"
+    },
+    {
+      "version": "261130.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.04v/VWT-Setup-261130.04v-win-x64.exe",
+      "sha256": "047430286646c02584612ddff5ae7726b74f619afe1a6c29d1ab978b7dea1e52",
+      "commits": [
+        "사이트별 라이센스 캡처 및 오프라인 OCR 기능 추가",
+        "OCR 빌드 검증 이미지 고정 및 글꼴 의존성 제거",
+        "Windows OCR 빌드 검증 로그 UTF-8 인코딩 적용"
+      ],
+      "source_sha": "219dd877b53dc9c508ca7a2f6a07bfe220c76d2a"
     }
   ]
 }
