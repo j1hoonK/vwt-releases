@@ -395,6 +395,15 @@
         "라이센스 OCR 진행 표시 및 확인 팝업 간격 개선"
       ],
       "source_sha": "2a6ca2217eed294d8f2eff2cc7f9ff636fdb0b8f"
+    },
+    {
+      "version": "261130.06v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.06v/VWT-Setup-261130.06v-win-x64.exe",
+      "sha256": "3caf8797a3da58f40e16f6c5b30725e768c44dd2ad941827d271586256e30f90",
+      "commits": [
+        "Linux 디버깅 AI 분석의뢰용 복사 및 UI 개선"
+      ],
+      "source_sha": "c0ce2ae87945f505dc9558baf674d9f3ed1888a0"
     }
   ]
 }
