@@ -366,6 +366,15 @@
         "Linux 디버깅 장애 판별 및 핵심 이상 징후 분석 개선"
       ],
       "source_sha": "6a8fd9e6e0238d64afc5347b3daf69846d7aacc4"
+    },
+    {
+      "version": "261130.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.03v/VWT-Setup-261130.03v-win-x64.exe",
+      "sha256": "a13817b142f5931b4ca30caa96d81fefd8ba4c164cfcdfe2faa6691cd9ca758d",
+      "commits": [
+        "Linux 디버깅 자체 로그 오탐 제거 및 장애 요약 개선"
+      ],
+      "source_sha": "d11f0fdc8e0a26a885bb6e31d1ded59fec2de583"
     }
   ]
 }
