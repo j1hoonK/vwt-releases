@@ -386,6 +386,15 @@
         "Windows OCR 빌드 검증 로그 UTF-8 인코딩 적용"
       ],
       "source_sha": "219dd877b53dc9c508ca7a2f6a07bfe220c76d2a"
+    },
+    {
+      "version": "261130.05v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.05v/VWT-Setup-261130.05v-win-x64.exe",
+      "sha256": "b2748a5ce534279fbe8b0a3d2a8b1f2ec5b8f7b0933eef176d0bec9c8ea1d568",
+      "commits": [
+        "라이센스 OCR 진행 표시 및 확인 팝업 간격 개선"
+      ],
+      "source_sha": "2a6ca2217eed294d8f2eff2cc7f9ff636fdb0b8f"
     }
   ]
 }
