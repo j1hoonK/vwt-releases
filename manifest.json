@@ -422,6 +422,15 @@
         "Linux 디버깅 로그 원문 보존 및 장애 우선순위 개선"
       ],
       "source_sha": "2ba685ed23d6d5e17f8cea0beed90ed2ae9b01c3"
+    },
+    {
+      "version": "261130.09v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261130.09v/VWT-Setup-261130.09v-win-x64.exe",
+      "sha256": "4b272c542acb9e21a5f7baa4710717a0d931adb86c64f5f808ef7597055b35bb",
+      "commits": [
+        "원격접속 헤더 렌더링 개선 및 전체 복사·root PW 복사 보완"
+      ],
+      "source_sha": "e6948020d7afc998b5c7f2cec51948f174826d08"
     }
   ]
 }
