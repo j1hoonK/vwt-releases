@@ -449,6 +449,15 @@
         "통합 설정창 및 단축키 변경·사이트 IP 자동 적용 추가"
       ],
       "source_sha": "13b4933c24ce08647a4c0a3194d2b5f811a821a4"
+    },
+    {
+      "version": "261201.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261201.03v/VWT-Setup-261201.03v-win-x64.exe",
+      "sha256": "c3751b5f4d3650654111d3b92a89256af5b78dd444430fd92908a70f7b4b1296",
+      "commits": [
+        "설정 화면 및 복합 단축키 개선과 동시입력 대상 지정 수정"
+      ],
+      "source_sha": "e2e6d91c8185f49b912b5c2f0d11f433ce18c7a1"
     }
   ]
 }
