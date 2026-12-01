@@ -458,6 +458,15 @@
         "설정 화면 및 복합 단축키 개선과 동시입력 대상 지정 수정"
       ],
       "source_sha": "e2e6d91c8185f49b912b5c2f0d11f433ce18c7a1"
+    },
+    {
+      "version": "261201.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261201.04v/VWT-Setup-261201.04v-win-x64.exe",
+      "sha256": "0470482f6ab49eaa521620c1a3e792eb60f4d6cf0c7bef71bf6c057fcdbf9e20",
+      "commits": [
+        "단축키 입력 포커스와 키 순서 개선 및 편집 방식 통일"
+      ],
+      "source_sha": "38dac15bb717da867b79b5090839779064929086"
     }
   ]
 }
