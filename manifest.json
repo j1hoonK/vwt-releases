@@ -431,6 +431,15 @@
         "원격접속 헤더 렌더링 개선 및 전체 복사·root PW 복사 보완"
       ],
       "source_sha": "e6948020d7afc998b5c7f2cec51948f174826d08"
+    },
+    {
+      "version": "261201.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261201.01v/VWT-Setup-261201.01v-win-x64.exe",
+      "sha256": "5d0dcde380efe68cb4c44753feba66246755f95e0e4835c7da176493ff1b07fd",
+      "commits": [
+        "원격 분할 동시입력 오류 수정 및 기본 단축키 추가"
+      ],
+      "source_sha": "d00fb5769398f6b93831d27f77615a3bb2447aa7"
     }
   ]
 }
