@@ -467,6 +467,15 @@
         "단축키 입력 포커스와 키 순서 개선 및 편집 방식 통일"
       ],
       "source_sha": "38dac15bb717da867b79b5090839779064929086"
+    },
+    {
+      "version": "261204.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261204.01v/VWT-Setup-261204.01v-win-x64.exe",
+      "sha256": "9c285b15b2c0ac82ece6348db386f3b80211b17cd5b0f75a65d97a9f29e105c0",
+      "commits": [
+        "파일 다운로드 정체 방지 및 진행 상태 표시 개선"
+      ],
+      "source_sha": "40b576c0c71d5410adfcbffb39683698c54319f9"
     }
   ]
 }
