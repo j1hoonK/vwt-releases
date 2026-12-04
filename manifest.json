@@ -476,6 +476,16 @@
         "파일 다운로드 정체 방지 및 진행 상태 표시 개선"
       ],
       "source_sha": "40b576c0c71d5410adfcbffb39683698c54319f9"
+    },
+    {
+      "version": "261204.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261204.02v/VWT-Setup-261204.02v-win-x64.exe",
+      "sha256": "e53013847680b8a215f021c0ced0c73ec1003a1ed9152428e18d6145949ea7b4",
+      "commits": [
+        "리눅스 디버깅 과거 이력 수집 개선 및 업데이트 종료 오류 수정",
+        "편집기 임시 파일을 Git 추적 대상에서 제외"
+      ],
+      "source_sha": "cbde194b0a31127f0201efd8b31d26397dcee7e9"
     }
   ]
 }
