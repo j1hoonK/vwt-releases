@@ -523,6 +523,15 @@
         "TrustedHosts 자동 등록 누락 및 WinRM 재접속 처리 개선"
       ],
       "source_sha": "103e033bdd12724c327dd673725144616d7e39e8"
+    },
+    {
+      "version": "261207.05v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.05v/VWT-Setup-261207.05v-win-x64.exe",
+      "sha256": "308df2caef9d8ba2860e5a22065c11350e17c5d317dbde8b88514d2da9c64c61",
+      "commits": [
+        "서버정보 체크 장애 유형 분류 및 상태 표시 개선"
+      ],
+      "source_sha": "09c14ab7648984c1858fdf84757f26c70ef5a874"
     }
   ]
 }
