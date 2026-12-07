@@ -486,6 +486,15 @@
         "편집기 임시 파일을 Git 추적 대상에서 제외"
       ],
       "source_sha": "cbde194b0a31127f0201efd8b31d26397dcee7e9"
+    },
+    {
+      "version": "261207.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.01v/VWT-Setup-261207.01v-win-x64.exe",
+      "sha256": "4276bc25a62fe96a176c5826f57f8e1f40832fa5e6ed18e8bb7783874a3ca304",
+      "commits": [
+        "Use Windows file ProductVersion for VMS server checks"
+      ],
+      "source_sha": "483940543fc96b7a1738aafec393ca0f09873e8d"
     }
   ]
 }
