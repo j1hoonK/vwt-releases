@@ -532,6 +532,15 @@
         "서버정보 체크 장애 유형 분류 및 상태 표시 개선"
       ],
       "source_sha": "09c14ab7648984c1858fdf84757f26c70ef5a874"
+    },
+    {
+      "version": "261207.06v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.06v/VWT-Setup-261207.06v-win-x64.exe",
+      "sha256": "85aa180ae0395ecfbe6aabc7cbf29bb7bfaa3ecd0fed18b2c7f469d3c1d49bdd",
+      "commits": [
+        "구성환경 Excel 내보내기 및 서버 하드웨어 정보 수집 기능 개선"
+      ],
+      "source_sha": "699ef2166201b7da800c304a4c9e6ecadad225de"
     }
   ]
 }
