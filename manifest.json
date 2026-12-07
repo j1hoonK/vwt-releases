@@ -495,6 +495,15 @@
         "Use Windows file ProductVersion for VMS server checks"
       ],
       "source_sha": "483940543fc96b7a1738aafec393ca0f09873e8d"
+    },
+    {
+      "version": "261207.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.02v/VWT-Setup-261207.02v-win-x64.exe",
+      "sha256": "bfe181e8c33c97caa16f17fb3282edc5f5f449cb9cce5b92bd0e0f142c30cc54",
+      "commits": [
+        "OCR 기능 유지 및 Windows 설치파일 빌드 시간 최적화"
+      ],
+      "source_sha": "78119e73aa574e59d63ddca1a0b09406961d39f4"
     }
   ]
 }
