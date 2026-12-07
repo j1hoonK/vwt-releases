@@ -514,6 +514,15 @@
         "WinRM 개선 작업 개발 현황 기록"
       ],
       "source_sha": "f021dfcc757b2f567957aff783bacb74c815c8b3"
+    },
+    {
+      "version": "261207.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.04v/VWT-Setup-261207.04v-win-x64.exe",
+      "sha256": "a8474a10d58f04471b102f1fb561d532a422577d636dbf65836369732ce6d562",
+      "commits": [
+        "TrustedHosts 자동 등록 누락 및 WinRM 재접속 처리 개선"
+      ],
+      "source_sha": "103e033bdd12724c327dd673725144616d7e39e8"
     }
   ]
 }
