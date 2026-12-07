@@ -504,6 +504,16 @@
         "OCR 기능 유지 및 Windows 설치파일 빌드 시간 최적화"
       ],
       "source_sha": "78119e73aa574e59d63ddca1a0b09406961d39f4"
+    },
+    {
+      "version": "261207.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.03v/VWT-Setup-261207.03v-win-x64.exe",
+      "sha256": "5c40978ed454e84c42fd6308a3313b54bd742a66bc83861491df9eb5c2eca579",
+      "commits": [
+        "Windows WinRM 호환성 개선 및 TrustedHosts 자동 등록 적용",
+        "WinRM 개선 작업 개발 현황 기록"
+      ],
+      "source_sha": "f021dfcc757b2f567957aff783bacb74c815c8b3"
     }
   ]
 }
