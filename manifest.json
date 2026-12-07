@@ -541,6 +541,15 @@
         "구성환경 Excel 내보내기 및 서버 하드웨어 정보 수집 기능 개선"
       ],
       "source_sha": "699ef2166201b7da800c304a4c9e6ecadad225de"
+    },
+    {
+      "version": "261207.07v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261207.07v/VWT-Setup-261207.07v-win-x64.exe",
+      "sha256": "0390cbf85a62c43004230cab9e9a491ddfd51cd9af744c02b1446f74ae8d7a90",
+      "commits": [
+        "구성환경 Excel 원본 양식 서식 복원"
+      ],
+      "source_sha": "375f6a1d84482d239a18aeb272d961d478c371fd"
     }
   ]
 }
