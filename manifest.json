@@ -568,6 +568,15 @@
         "SSH 설정 변경 관리자 권한 인증 방식 확장"
       ],
       "source_sha": "021441baf7cbcad89e774f57ed744bb7878545f7"
+    },
+    {
+      "version": "261208.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261208.03v/VWT-Setup-261208.03v-win-x64.exe",
+      "sha256": "4fa30ce74528cf10eb2ab541356326e59ce23680c71825468359fffe72577a78",
+      "commits": [
+        "서버정보 및 구성환경 Excel GPU 모델명 표시 간소화"
+      ],
+      "source_sha": "db44c83e53464bd2df60a59f9220778a6b479ec8"
     }
   ]
 }
