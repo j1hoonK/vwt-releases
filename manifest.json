@@ -550,6 +550,15 @@
         "구성환경 Excel 원본 양식 서식 복원"
       ],
       "source_sha": "375f6a1d84482d239a18aeb272d961d478c371fd"
+    },
+    {
+      "version": "261208.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261208.01v/VWT-Setup-261208.01v-win-x64.exe",
+      "sha256": "c5a877056e14bbc55c75035f45a854ebf7d35bbbc3e6306726c5d6aeec54a7f3",
+      "commits": [
+        "SSH 설정 변경 방화벽 판별 오류 수정 및 확인 절차 간소화"
+      ],
+      "source_sha": "d154c58e3a9900c2bd759d03eb47360447d7f0a0"
     }
   ]
 }
