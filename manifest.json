@@ -577,6 +577,15 @@
         "서버정보 및 구성환경 Excel GPU 모델명 표시 간소화"
       ],
       "source_sha": "db44c83e53464bd2df60a59f9220778a6b479ec8"
+    },
+    {
+      "version": "261208.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261208.04v/VWT-Setup-261208.04v-win-x64.exe",
+      "sha256": "50a96c6484cba2ff2d238a282638c2f4fa1de1a68e7e5e38f490266f8b14fd27",
+      "commits": [
+        "SSH 서비스 별칭 판별 오류 수정 및 Port 변경 후 접속정보 즉시 갱신"
+      ],
+      "source_sha": "e00256eb85f9ae8dc93a6358182f24cd64ecff44"
     }
   ]
 }
