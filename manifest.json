@@ -596,6 +596,17 @@
         "Linux 원격 터미널 단어 및 줄 단위 선택 기능 추가"
       ],
       "source_sha": "9556ffb3d19365139312be4cbbde443896cb7951"
+    },
+    {
+      "version": "261209.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261209.02v/VWT-Setup-261209.02v-win-x64.exe",
+      "sha256": "c3ba0d83cfa8312ca1d09d93d8b28107b44b72d2abbbd794f9b6df34f6e4e73e",
+      "commits": [
+        "구성환경 Excel 수정본 서식 적용 및 수량 숫자형 저장 개선",
+        "라이선스 OCR SDK 인식 개선 및 장비 개수 대체 처리 추가",
+        "라이선스 연계 Excel 수량 검증을 숫자형 기준으로 변경"
+      ],
+      "source_sha": "c89f8fbc0ecf592b6580720dcac6d07c71d82aea"
     }
   ]
 }
