@@ -607,6 +607,15 @@
         "라이선스 연계 Excel 수량 검증을 숫자형 기준으로 변경"
       ],
       "source_sha": "c89f8fbc0ecf592b6580720dcac6d07c71d82aea"
+    },
+    {
+      "version": "261209.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261209.03v/VWT-Setup-261209.03v-win-x64.exe",
+      "sha256": "d4af772113f69e576ee50be355efec0ed089f21f52c4eea034e340087e7b123b",
+      "commits": [
+        "서버정보 체크 및 구성환경 Excel 데이터 기준 통일"
+      ],
+      "source_sha": "d72d7effa7e29fd11a499f83dddbee1c57a6faa1"
     }
   ]
 }
