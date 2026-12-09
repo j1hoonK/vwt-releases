@@ -586,6 +586,16 @@
         "SSH 서비스 별칭 판별 오류 수정 및 Port 변경 후 접속정보 즉시 갱신"
       ],
       "source_sha": "e00256eb85f9ae8dc93a6358182f24cd64ecff44"
+    },
+    {
+      "version": "261209.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261209.01v/VWT-Setup-261209.01v-win-x64.exe",
+      "sha256": "865acbcbd1006931723c6dc14871a419d3dd0ac54ba23e1017c8dcdf4f6b5d59",
+      "commits": [
+        "Ubuntu SSH 설정 변경 호환성 및 적용 검증 개선",
+        "Linux 원격 터미널 단어 및 줄 단위 선택 기능 추가"
+      ],
+      "source_sha": "9556ffb3d19365139312be4cbbde443896cb7951"
     }
   ]
 }
