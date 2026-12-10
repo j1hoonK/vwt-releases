@@ -643,6 +643,15 @@
         "작은 창에서 서버트리 너비 조절 정상화"
       ],
       "source_sha": "6cc36740c181dac320760b04c76ddd5b2397bad7"
+    },
+    {
+      "version": "261210.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261210.04v/VWT-Setup-261210.04v-win-x64.exe",
+      "sha256": "9868a4fadde1b78c09918b77b61e1afa41891d0de79db441be6cb92357cad5c8",
+      "commits": [
+        "GPU 드라이버 버전 표시 및 열린 터미널 전체 복사 개선"
+      ],
+      "source_sha": "b551d28822f8e90f931b16f7f4f8a1e950f3bedb"
     }
   ]
 }
