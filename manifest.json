@@ -616,6 +616,15 @@
         "서버정보 체크 및 구성환경 Excel 데이터 기준 통일"
       ],
       "source_sha": "d72d7effa7e29fd11a499f83dddbee1c57a6faa1"
+    },
+    {
+      "version": "261210.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261210.01v/VWT-Setup-261210.01v-win-x64.exe",
+      "sha256": "3d050d85e291af41124089c687305596f827c7fa488fc109bc21237c20b88e5d",
+      "commits": [
+        "구성환경 Excel 계정 선택 내보내기 추가 및 물리 서버 제목 변경"
+      ],
+      "source_sha": "ec85cec66fcb1efa16a0e8524acddaf3eb1ef446"
     }
   ]
 }
