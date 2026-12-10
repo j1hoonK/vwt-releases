@@ -634,6 +634,15 @@
         "원격 접속 탭 일반 계정 PW 복사 기능 추가"
       ],
       "source_sha": "830da4d2bc6fc1c1fe9da5d241dc1511bebecdb2"
+    },
+    {
+      "version": "261210.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261210.03v/VWT-Setup-261210.03v-win-x64.exe",
+      "sha256": "09fb460b052d6312d49936cdb1a03f74aa3fac79ce772849112715dc3ab38e77",
+      "commits": [
+        "작은 창에서 서버트리 너비 조절 정상화"
+      ],
+      "source_sha": "6cc36740c181dac320760b04c76ddd5b2397bad7"
     }
   ]
 }
