@@ -625,6 +625,15 @@
         "구성환경 Excel 계정 선택 내보내기 추가 및 물리 서버 제목 변경"
       ],
       "source_sha": "ec85cec66fcb1efa16a0e8524acddaf3eb1ef446"
+    },
+    {
+      "version": "261210.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261210.02v/VWT-Setup-261210.02v-win-x64.exe",
+      "sha256": "b370cff568dc773af0eaf3f3586e148825d3304d3b5f560dcd2ded33ddd5efdf",
+      "commits": [
+        "원격 접속 탭 일반 계정 PW 복사 기능 추가"
+      ],
+      "source_sha": "830da4d2bc6fc1c1fe9da5d241dc1511bebecdb2"
     }
   ]
 }
