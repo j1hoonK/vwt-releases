@@ -661,6 +661,15 @@
         "Excel 이중화 표시 간소화 및 디스크 /mnt 제외"
       ],
       "source_sha": "6d264d922d60c1cb8c2d65fa6d35f8584ec4e7ad"
+    },
+    {
+      "version": "261211.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261211.02v/VWT-Setup-261211.02v-win-x64.exe",
+      "sha256": "ee3eeaaf849704714fa95a0f6d57fb368821dfedda5c31fba38cfc937308b167",
+      "commits": [
+        "Excel 기본 파일명을 VMS 운영환경 및 저장 날짜 형식으로 변경"
+      ],
+      "source_sha": "862d7d5dceb58ec2e3adeb4fc7a1938f61b4848d"
     }
   ]
 }
