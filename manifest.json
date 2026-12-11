@@ -652,6 +652,15 @@
         "GPU 드라이버 버전 표시 및 열린 터미널 전체 복사 개선"
       ],
       "source_sha": "b551d28822f8e90f931b16f7f4f8a1e950f3bedb"
+    },
+    {
+      "version": "261211.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261211.01v/VWT-Setup-261211.01v-win-x64.exe",
+      "sha256": "e02f6dcd9d5801e83d69f7d619a64b218d12f359951a3edbbf3f941520e60d0c",
+      "commits": [
+        "Excel 이중화 표시 간소화 및 디스크 /mnt 제외"
+      ],
+      "source_sha": "6d264d922d60c1cb8c2d65fa6d35f8584ec4e7ad"
     }
   ]
 }
