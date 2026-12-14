@@ -670,6 +670,15 @@
         "Excel 기본 파일명을 VMS 운영환경 및 저장 날짜 형식으로 변경"
       ],
       "source_sha": "862d7d5dceb58ec2e3adeb4fc7a1938f61b4848d"
+    },
+    {
+      "version": "261214.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261214.01v/VWT-Setup-261214.01v-win-x64.exe",
+      "sha256": "e3ae219c3e22db6373b0c839d33eee923106ac4ab927443b6973b7b2b043adad",
+      "commits": [
+        "OCR 누락 수량 집중 인식 및 전처리 최적화"
+      ],
+      "source_sha": "0207afe2bcb59db94b0731297c8ed7ef6b54da44"
     }
   ]
 }
