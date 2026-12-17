@@ -708,6 +708,15 @@
         "SMART 비활성 디스크 임시 활성화 검사 및 복원"
       ],
       "source_sha": "92caea9fb718694e57bfe4b9f55cb11b4cd71933"
+    },
+    {
+      "version": "261217.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261217.04v/VWT-Setup-261217.04v-win-x64.exe",
+      "sha256": "082a76a9bde932600bc98c75a31655bfd97b558ed2193502b8e94623e01e5fa8",
+      "commits": [
+        "내장 smartctl 임시 활성화 검사 및 복원 안정화"
+      ],
+      "source_sha": "8f4dd59051ea18e19735a86f8a9d18dd602d475d"
     }
   ]
 }
