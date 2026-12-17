@@ -690,6 +690,15 @@
         "OCR 패키지 서명 검증 방식 개선"
       ],
       "source_sha": "081176ec25f94275a837c6e2bfd78a3fc14ab354"
+    },
+    {
+      "version": "261217.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261217.02v/VWT-Setup-261217.02v-win-x64.exe",
+      "sha256": "a15548a9b5e3dca8bb350a95b3bd6ee734b668e9476ef1d9d46f10c58bba9231",
+      "commits": [
+        "사이트 선택 후 메인 창 로딩 표시 개선"
+      ],
+      "source_sha": "09e7b87a66d7f3499b3ef4dd51b0db35f44093e0"
     }
   ]
 }
