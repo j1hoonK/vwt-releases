@@ -679,6 +679,17 @@
         "OCR 누락 수량 집중 인식 및 전처리 최적화"
       ],
       "source_sha": "0207afe2bcb59db94b0731297c8ed7ef6b54da44"
+    },
+    {
+      "version": "261217.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261217.01v/VWT-Setup-261217.01v-win-x64.exe",
+      "sha256": "b2b05fd9bd206614d847b389b1b060e5ed0fab989f863c7c50b6996882fcf273",
+      "commits": [
+        "중복 실행 확인 팝업 추가",
+        "OCR 고정 패키지 설치 불일치 수정",
+        "OCR 패키지 서명 검증 방식 개선"
+      ],
+      "source_sha": "081176ec25f94275a837c6e2bfd78a3fc14ab354"
     }
   ]
 }
