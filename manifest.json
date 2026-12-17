@@ -717,6 +717,15 @@
         "내장 smartctl 임시 활성화 검사 및 복원 안정화"
       ],
       "source_sha": "8f4dd59051ea18e19735a86f8a9d18dd602d475d"
+    },
+    {
+      "version": "261217.05v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261217.05v/VWT-Setup-261217.05v-win-x64.exe",
+      "sha256": "0b721f2e63dcf20b8b5b28ff32a156c4102896c8b0d2e677204945f239eeb60d",
+      "commits": [
+        "폐쇄망 SMART 임시 활성화 결과 판정 및 원복 오류 표시 개선"
+      ],
+      "source_sha": "97a6d90a1e0645fa683b020c2c7291360c1c7e4c"
     }
   ]
 }
