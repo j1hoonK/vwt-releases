@@ -699,6 +699,15 @@
         "사이트 선택 후 메인 창 로딩 표시 개선"
       ],
       "source_sha": "09e7b87a66d7f3499b3ef4dd51b0db35f44093e0"
+    },
+    {
+      "version": "261217.03v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261217.03v/VWT-Setup-261217.03v-win-x64.exe",
+      "sha256": "0949d50ac08f2e283627b6559a6933ee714300ca75cc695a2b87fae024e574ef",
+      "commits": [
+        "SMART 비활성 디스크 임시 활성화 검사 및 복원"
+      ],
+      "source_sha": "92caea9fb718694e57bfe4b9f55cb11b4cd71933"
     }
   ]
 }
