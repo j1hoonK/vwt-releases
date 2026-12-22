@@ -726,6 +726,15 @@
         "폐쇄망 SMART 임시 활성화 결과 판정 및 원복 오류 표시 개선"
       ],
       "source_sha": "97a6d90a1e0645fa683b020c2c7291360c1c7e4c"
+    },
+    {
+      "version": "261222.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261222.01v/VWT-Setup-261222.01v-win-x64.exe",
+      "sha256": "a3ff6c1dda8d253d3033e0b96c511100610d3d267a670f91aaa3245e74bf3baf",
+      "commits": [
+        "선별관제 라이센스 OCR 및 카메라 합계 개선"
+      ],
+      "source_sha": "78663d58e47e0541ef94e4861dc8958aed2f1f5c"
     }
   ]
 }
