@@ -762,6 +762,16 @@
         "원격 화면 확대 및 도구 모음 배치 개선"
       ],
       "source_sha": "3d744b050d0b311e21ef4f827c398f7f90104ca2"
+    },
+    {
+      "version": "261224.04v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261224.04v/VWT-Setup-261224.04v-win-x64.exe",
+      "sha256": "8e3df3bcaa8fac222c12f3c33a1d0c7fef47173a57a5f29d46d243d5a95efb0a",
+      "commits": [
+        "Windows 서버정보 자동 대체 수집 및 QA 안정화",
+        "최신 UI 통합 회귀 검증 및 상태색 동기화 개선"
+      ],
+      "source_sha": "9468d5fec6a1c0982d2ac0257b952e42a0cef845"
     }
   ]
 }
