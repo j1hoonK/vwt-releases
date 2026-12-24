@@ -744,6 +744,15 @@
         "선별관제 한글 OCR 재인식 정확도 개선"
       ],
       "source_sha": "312f617040c4036ebd8598e6699cb43578dd0972"
+    },
+    {
+      "version": "261224.02v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261224.02v/VWT-Setup-261224.02v-win-x64.exe",
+      "sha256": "6e80ea6962409d00abb70d149c7ee009a252e710e500838d9b40a4bb683dc59f",
+      "commits": [
+        "원격 접속 작업영역 화면확대 기능 추가"
+      ],
+      "source_sha": "f9f0ab81e80a2d531639359da12196440b14e019"
     }
   ]
 }
