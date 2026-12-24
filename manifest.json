@@ -735,6 +735,15 @@
         "선별관제 라이센스 OCR 및 카메라 합계 개선"
       ],
       "source_sha": "78663d58e47e0541ef94e4861dc8958aed2f1f5c"
+    },
+    {
+      "version": "261224.01v",
+      "installer_url": "https://github.com/j1hoonK/vwt-releases/releases/download/v261224.01v/VWT-Setup-261224.01v-win-x64.exe",
+      "sha256": "190c46de516080fc1517a23823b4059854455f220d1e950787931eac8f185753",
+      "commits": [
+        "선별관제 한글 OCR 재인식 정확도 개선"
+      ],
+      "source_sha": "312f617040c4036ebd8598e6699cb43578dd0972"
     }
   ]
 }
